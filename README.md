@@ -293,13 +293,6 @@ Sets the global note size to 1.8 'giant' or 0.6 'tiny' for visibility or challen
 
 ---
 
-## Arcade Doubler modifier
-
-Feature request for a modifier that turns single inputs into doubles so arcade controllers can play console charts.
-**Not leaderboard legal.**
-
----
-
 ## Ending Skip modifier
 
 Feature request for a modifier that skips a long outro in lieu of using the Set Ending Time setting. Leaderboard legal.
@@ -444,8 +437,8 @@ Please include:
 ### Known Issues
 
 - Ending Skip modifier only shows the toast on the default skin for now - later skins will be added in further updates
-- Beta build video drift bug is mostly fixed except for a few hiccups on the editor side (hint, please don't try to play a whole VFX chart in the editor's playtest)
-- Nightcore modifier is incompatible with video drift fix (causes stutters and stops during gameplay and the fix isn't worth the cost)
+- Beta build video drift bug has been fixed upstream (thanks EIREXE!!)
+- Nightcore modifier is incompatible with video drift fix (causes stutters and stops during gameplay and the fix isn't worth the cost) (FIXED 12/26)
 - Favorites button does not yet properly work on Steam Deck due to a possible conflict in UserSettings (possibly fixed to include UserSettings)
 - Stopping play-in-editor during Hold End causes strange VFX artifacts (scrubbing away from the note fixes this)
 - Editor-side stutter bug is fixed but notes with a start time of -0 still cause animated VFX failure
