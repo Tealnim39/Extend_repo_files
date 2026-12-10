@@ -301,14 +301,14 @@ Feature request for a modifier that skips a long outro in lieu of using the Set 
 
 ## 🎵 Media Player
 
-An audio-only media player for any song in your Project Heartbeat library.
+A media player for any song in your Project Heartbeat library.
 
 ### Features
 
 - **Media controls**: Forward and back, shuffle, repeat
 - **Streamlined folder access**: Choose from the Official Songs, your Editor folder, or the game's UGC directory
 - **Multiple serializable playlists**: Your song list persists on exit, and the game remembers which playlist you're on.
-- **Audio Only**: Due to serious difficulties with video sync, this feature can only play audio.
+- **Experimental Video Mode**: Variants don't allow video yet, but video is now enabled thanks to the video sync fix.
 - **Play In Game button**: Brings up the PreGameScreen for the currently playing song.
 - **Rich Presence Integration**: Currently only supported on Discord.
 
