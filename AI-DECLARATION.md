@@ -12,7 +12,7 @@ processes:
 
 ## Notes
 
-Project Heartbeat: Extend is a vibe-coded mod for Project Heartbeat, built mainly at the copilot level. The human (Teal, creative director) prompts and approves; the AI acts on the whole task and asks for permission or clarification. This covers design, implementation, testing, code review, documentation and the deployed scripts.
+Project Heartbeat EXTEND is a vibe-coded mod for Project Heartbeat, built mainly at the copilot level. The human (Teal, creative director) prompts and approves; the AI acts on the whole task and asks for permission or clarification. This covers design, implementation, testing, code review, documentation and the deployed scripts.
 
 ChatGPT wrote most of the early code, including the first VFX modifier prototype. Claude later took over and improved on that work.
 
