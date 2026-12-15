@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35770177/README.md)
-
 [![AI-DECLARATION: copilot](https://img.shields.io/badge/䷼%20AI--DECLARATION-copilot-fee2e2?labelColor=fee2e2)](https://ai-declaration.md)
 
 <img width="1520" height="820" alt="Blank Logo Base 2" src="https://github.com/user-attachments/assets/d3a8c650-6ed0-4871-bca9-436cfd06d53f" />
