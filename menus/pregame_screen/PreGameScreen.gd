@@ -486,7 +486,7 @@ func _on_play_in_media_player_pressed():
 	if current_song == null:
 		return
 
-	var audio_path = current_song.get_song_audio_res_path()
+	var audio_path = _get_media_player_audio_path()
 	if audio_path.is_empty() or not FileAccess.file_exists(audio_path):
 		print("[PreGame] No audio file found for song: %s" % current_song.title)
 		return
@@ -502,17 +502,16 @@ func _on_play_in_media_player_pressed():
 	if not pl:
 		pl = MediaPlaylist.new(playlist_name)
 
-	# Check if the song is already in the playlist by matching folder names
-	var song_folder = current_song.path.trim_suffix("/").get_file()
+	# Check if this exact audio file is already in the playlist. Matching by folder
+	# isn't enough: a song's variants all live in the same folder.
 	var found_index := -1
 	for i in range(pl.items.size()):
-		var item_folder = pl.items[i].audio_path.get_base_dir().get_file()
-		if item_folder == song_folder:
+		if _is_same_file(pl.items[i].audio_path, audio_path):
 			found_index = i
 			break
 
 	if found_index < 0:
-		# Add to playlist
+		# Add to playlist (the media player adds the variant's name to the title)
 		var item = MediaItem.from_file(audio_path)
 		item.title = current_song.title
 		item.artist = current_song.artist
@@ -525,6 +524,32 @@ func _on_play_in_media_player_pressed():
 
 	# Navigate to the media player and start playback
 	change_to_menu("media_player", false, {"play_song": true})
+
+# Audio file for the variant picked in the variant selector, or the main audio.
+# Variants that only exist in the YouTube cache have no file in the song folder,
+# so those use the main audio too.
+func _get_media_player_audio_path() -> String:
+	if variant_select:
+		var variant: int = variant_select.value
+		if variant >= 0 and current_song.has_variant(variant) \
+				and not current_song.get_variant_data(variant).variant_audio.is_empty():
+			var variant_path: String = current_song.get_variant_audio_res_path(variant)
+			if FileAccess.file_exists(variant_path):
+				return variant_path
+		if variant >= 0:
+			print("[PreGame] Variant %d has no audio file, using the main audio" % variant)
+	return current_song.get_song_audio_res_path()
+
+# Same check as HBMediaPlayerMenu: Steam hands out backslash paths on Windows and
+# Godot doesn't, so normalize first
+func _is_same_file(a: String, b: String) -> bool:
+	if a.is_empty() or b.is_empty():
+		return false
+	var path_a := ProjectSettings.globalize_path(a).replace("\\", "/").simplify_path()
+	var path_b := ProjectSettings.globalize_path(b).replace("\\", "/").simplify_path()
+	if OS.get_name() == "Windows":
+		return path_a.nocasecmp_to(path_b) == 0
+	return path_a == path_b
 
 func _on_pack_selected(new_value):
 	var chosen_key := String(new_value)
