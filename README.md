@@ -55,7 +55,7 @@ Quality-of-life improvements that streamline the charting workflow:
 - **VFX indicators**: See which songs have VFX before playing
 - **Enhanced Pre-Game Screen**: Icon and resource pack selector, VFX context stamp, Perfect Run helpers
 - **Additional Category Tabs**: Song list now includes 'Extend' and 'Favorites' tabs, with an 'Add to Favorites' option on every song list item
-- **Media Player**: Play any song in your Project Heartbeat library (Audio only)
+- **Media Player**: Play any video in your Project Heartbeat library
 - **Many more smaller features**: Restart/Quit option on fail, new SVG icons for Media Player, and more
 
 ---
@@ -308,7 +308,7 @@ A media player for any song in your Project Heartbeat library.
 - **Media controls**: Forward and back, shuffle, repeat
 - **Streamlined folder access**: Choose from the Official Songs, your Editor folder, or the game's UGC directory
 - **Multiple serializable playlists**: Your song list persists on exit, and the game remembers which playlist you're on.
-- **Experimental Video Mode**: Variants don't allow video yet, but video is now enabled thanks to the video sync fix.
+- **Experimental Video Mode**: Video is now enabled thanks to the video sync fix.
 - **Play In Game button**: Brings up the PreGameScreen for the currently playing song.
 - **Rich Presence Integration**: Currently only supported on Discord.
 
