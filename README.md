@@ -66,9 +66,9 @@ Quality-of-life improvements that streamline the charting workflow:
 
 1. Opt-in to the beta on Steam by clicking on 'Selected Version' and choosing 'beta' from the list of options. 
 2. Browse your Local Files, find the "Project Heartbeat.pck" file, make a copy and back it up
-3. Replace it with the modded version here: https://drive.google.com/file/d/19uOrstcvt0OTur4G69dJ-YKFiaXeupXW/view?usp=sharing
+3. Replace it with the modded version here: https://drive.google.com/file/d/1SP_yvB5AF3zOMkYpYW8EpMTOCNirGrzY/view?usp=sharing
 4. Rename your executable to the corresponding .pck file name.
-5. Place the current version of the VFX Scripts into your editor_scripts folder (from Tools/Open User Directory in the game): https://drive.google.com/file/d/1RboERkKo3d7albzlhhxhNhI46YHIvLrg/view?usp=sharing
+5. Place the current version of the VFX Scripts into your editor_scripts folder (from Tools/Open User Directory in the game): https://drive.google.com/file/d/1b7r3slNBq9XcfBsr5fA_oUd5h6qMpTS5/view?usp=sharing
 6. (Windows users) Open a window to your local files, type 'cmd' in the path field to open command prompt, then type "project heartbeat extend beta" (*with* quotes) to launch the game with the console visible.
 
 ---
